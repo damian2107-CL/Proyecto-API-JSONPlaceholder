@@ -2,7 +2,36 @@
 
 Este proyecto consume [JSONPlaceholder](https://jsonplaceholder.typicode.com), una API pública de prueba. Permite practicar solicitudes HTTP con distintos grupos de datos.
 
-> **Estado del proyecto:** el flujo CRUD de `posts` está implementado como ejemplo. Los demás grupos aparecen en el menú, pero sus operaciones deben ser desarrolladas por los estudiantes.
+Estado del proyecto: COMPLETADO.
+
+Se implementaron las operaciones CRUD para los seis
+recursos disponibles en JSONPlaceholder:
+
+- Posts
+- Comments
+- Albums
+- Photos
+- Todos
+- Users
+
+Cada recurso permite realizar las siguientes operaciones:
+
+1. GET: consultar todos los registros.
+2. GET por ID: consultar un registro específico.
+3. POST: crear un registro.
+4. PUT: actualizar un registro.
+5. DELETE: eliminar un registro.
+
+El proyecto está desarrollado en Python y utiliza
+las bibliotecas requests y prettytable.
+
+Las operaciones fueron implementadas siguiendo
+una estructura organizada en capas de negocio
+y presentación.
+
+Nota: JSONPlaceholder simula las operaciones de
+creación, actualización y eliminación.
+Los cambios no se almacenan permanentemente.
 
 ---
 
